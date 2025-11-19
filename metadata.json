@@ -1,0 +1,5 @@
+{
+  "name": "ResuMate AI",
+  "description": "An intelligent resume and cover letter builder that uses your master profile to generate tailored applications for specific job descriptions.",
+  "requestFramePermissions": []
+}
